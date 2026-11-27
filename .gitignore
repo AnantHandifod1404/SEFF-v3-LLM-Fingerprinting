@@ -1,0 +1,19 @@
+# Python environments & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# HuggingFace local caches
+.cache/
+huggingface/
+*.bin
+*.safetensors
